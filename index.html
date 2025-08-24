@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Lista de Números</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Adicionar números</h1>
+
+    <div class="boxes">
+      <!-- Container 1: Entrada -->
+      <div class="box entrada">
+        <h2>Entrada</h2>
+        <input type="number" id="numero" class="barra" placeholder="Digite um número">
+        <br>
+        <button onclick="adicionarNumero()" class="butao">Adicionar</button>
+        <button onclick="limparLista()" class="butao"></button>>Limpar</button>
+      </div>
+
+      <!-- Container 2: Lista -->
+      <div class="box lista">
+        <h2>Lista</h2>
+        <ul id="lista"></ul>
+      </div>
+
+      <!-- Container 3: Resultados -->
+      <div class="box resultados">
+        <h2>Resultados</h2>
+        <p>Quantidade: <span id="qtd">0</span></p>
+        <p>Soma: <span id="soma">0</span></p>
+        <p>Média: <span id="media">0</span></p>
+        <p>Maior: <span id="maior">-</span></p>
+        <p>Menor: <span id="menor">-</span></p>
+      </div>
+    </div>
+  </div>
+  <script src="js/script.js"></script>
+</body>
+</html>
